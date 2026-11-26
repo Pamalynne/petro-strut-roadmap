@@ -177,8 +177,8 @@ input[type=text]#own{min-height:48px}
 
 <script>
 /* =================== PAM: EDIT THESE =================== */
-const UNLOCKED  = 5;                      // steps Riaan can open
-const COMPLETED = [1, 2, 3, 4];                    // steps whose answers are in
+const UNLOCKED  = 6;                      // steps Riaan can open
+const COMPLETED = [1, 2, 3, 4, 5];                    // steps whose answers are in
 const PAM_EMAIL = 'pamalynne@gmail.com';
 /* ======================================================= */
 
@@ -293,6 +293,20 @@ STEPS[5] = {
     { label: 'Names customers use', q: 'Is this what customers call cable ladder?',
       why: 'These help customers find you on Google and in the website search. Add any others, including competitor names. They are used for search only and never shown.',
       fact: 'Cable rack, ladder rack, ladder tray, medium duty ladder, heavy duty ladder, structural ladder, edge mount ladder' }
+  ]
+};
+
+STEPS[6] = {
+  cards: [
+    { type: 'choose', label: 'Asked every week', q: 'What do customers ask you every week?',
+      why: 'First thing that comes to mind. Pick all that sound familiar, or add your own. These become the questions answered on the website.',
+      options: ['Do you have it in stock?', 'How long will it take?', 'Can you deliver to site?', 'What will it cost?', 'Can you powder coat it?', 'Which product do I need for this job?', 'What load can it take?', 'Do you have an equivalent to another brand?', 'Can you make it to my size?', 'Can I collect today?'] },
+    { type: 'open', label: 'Takes longest to answer', q: 'Which question takes the longest to answer?',
+      why: 'The one that usually turns into a long phone call. The website could do some of that explaining for you.',
+      placeholder: 'The question, and why it takes long' },
+    { type: 'open', label: 'Wish they would ask', q: 'Is there a question you wish customers would ask, but don\'t?',
+      why: 'Something that would save everyone trouble if they knew to ask it. Skip if nothing comes to mind.',
+      placeholder: 'The question you wish they asked' }
   ]
 };
 
