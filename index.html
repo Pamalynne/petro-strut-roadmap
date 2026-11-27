@@ -177,8 +177,8 @@ input[type=text]#own{min-height:48px}
 
 <script>
 /* =================== PAM: EDIT THESE =================== */
-const UNLOCKED  = 6;                      // steps Riaan can open
-const COMPLETED = [1, 2, 3, 4, 5];                    // steps whose answers are in
+const UNLOCKED  = 7;                      // steps Riaan can open
+const COMPLETED = [1, 2, 3, 4, 5, 6];                    // steps whose answers are in
 const PAM_EMAIL = 'pamalynne@gmail.com';
 /* ======================================================= */
 
@@ -307,6 +307,26 @@ STEPS[6] = {
     { type: 'open', label: 'Wish they would ask', q: 'Is there a question you wish customers would ask, but don\'t?',
       why: 'Something that would save everyone trouble if they knew to ask it. Skip if nothing comes to mind.',
       placeholder: 'The question you wish they asked' }
+  ]
+};
+
+STEPS[7] = {
+  cards: [
+    { label: 'LD19', q: 'Is this right for LD19?', why: 'From your catalogue. Widths in mm.', fact: 'Light duty, perforated\nWidths: 50, 76, 101, 152, 203, 228, 304\nStandard length: 3 m\nFinish: pre-galvanised (PG)' },
+    { label: 'MD38', q: 'Is this right for MD38?', why: 'From your catalogue. Widths in mm.', fact: 'Medium duty, perforated\nWidths: 76, 114, 152, 228, 304\nStandard length: 3 m\nFinish: hot-dip galvanised (HDG)' },
+    { label: 'HD76', q: 'Is this right for HD76?', why: 'From your catalogue. Widths in mm.', fact: 'Heavy duty, perforated\nWidths: 76, 114, 152, 228, 304, 457, 609\nStandard length: 3 m\nFinish: hot-dip galvanised (HDG)' },
+    { label: 'RF30', q: 'Is this right for RF30?', why: 'From your catalogue. Widths in mm.', fact: 'Return flange, 27 mm side\nWidths: 50, 75, 100, 150, 225, 300, 450, 600, 750, 900\nStandard length: 3 m\nFinish: pre-galvanised (PG)' },
+    { label: 'RF50', q: 'Is this right for RF50?', why: 'From your catalogue. Widths in mm.', fact: 'Return flange, 50 mm side\nWidths: 75, 100, 150, 225, 300, 450, 600, 750, 900\nStandard length: 3 m\nFinish: pre-galvanised (PG)' },
+    { type: 'open', label: 'RFE30 and RFE50', q: 'And the made-to-order ones: RFE30 and RFE50?',
+      why: 'What makes them different from RF30 and RF50, plus their widths, length and finish. Whatever you know off-hand is fine.',
+      placeholder: 'For example: same widths as RF30, but…' },
+    { type: 'choose', label: 'Pieces available', q: 'Which pieces do your cable trays come in?', why: 'Pick all that apply, or add your own. If it differs per tray, say so in the comments.',
+      options: ['Straight length (CT)', 'Horizontal bend (HB)', 'Internal bend (IB)', 'External bend (EB)', 'Tee (T)', '4-way (4W)', 'Covers', 'Reducers', 'Splice sets'] },
+    { type: 'choose', max: 1, label: 'Powder coating', q: 'Can cable trays be powder coated?', why: 'If only some can, say which in the comments.',
+      options: ['Yes, all of them', 'Some of them', 'No'] },
+    { label: 'Names customers use', q: 'Is this what customers call cable tray?',
+      why: 'For Google and the website search only, never shown. Add any others, including competitor names.',
+      fact: 'Perforated tray, light duty tray, heavy duty tray, deep tray, flat tray, return flange tray, lipped tray, RF tray' }
   ]
 };
 
